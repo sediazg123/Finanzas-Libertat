@@ -6,6 +6,10 @@ Alianza Valores a partir de los últimos 10 episodios del podcast y contrastarla
 
 ## Entradas
 - Canal: https://www.youtube.com/@comunicacionesalianza1056/videos (episodios "AAH #NNN").
+- Spotify (mismo podcast): https://open.spotify.com/show/1ELKTNsOhqx6kztoWnQgbC
+- Correr en el PC de Sergio (YouTube no bloquea ahí):
+  `pip install yt-dlp` y luego `python execution/podcast_transcripts.py 10`. Subir los .txt de `.tmp/podcast/`
+  a SharePoint (carpeta Podcasts del canal Libertat Administrativo) para que Claude los lea con el conector.
 - Estado del Endowment (pestaña Endowment del libro Resumen de Facturas vigente).
 
 ## Herramienta

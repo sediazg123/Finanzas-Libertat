@@ -17,12 +17,15 @@ import subprocess
 import sys
 from pathlib import Path
 
+# Se llama como módulo de Python para que funcione igual en Windows, Mac y Linux.
+YTDLP = [sys.executable, "-m", "yt_dlp"]
+
 CANAL = "https://www.youtube.com/@comunicacionesalianza1056/videos"
 
 
 def listar(canal, n):
     out = subprocess.run(
-        ["yt-dlp", "--flat-playlist", "--playlist-end", str(n), "--print", "%(id)s\t%(title)s",
+        YTDLP + ["--flat-playlist", "--playlist-end", str(n), "--print", "%(id)s\t%(title)s",
          "--extractor-args", "youtube:lang=es", canal],
         capture_output=True, text=True, check=True).stdout
     return [l.split("\t", 1) for l in out.strip().splitlines() if "\t" in l]
@@ -30,7 +33,7 @@ def listar(canal, n):
 
 def bajar_subs(vid, carpeta):
     subprocess.run(
-        ["yt-dlp", "--skip-download", "--write-auto-subs", "--write-subs", "--sub-langs", "es.*,es",
+        YTDLP + ["--skip-download", "--write-auto-subs", "--write-subs", "--sub-langs", "es.*,es",
          "--sub-format", "vtt", "--print", "%(upload_date)s", "--no-simulate",
          "-o", str(carpeta / "%(id)s.%(ext)s"), f"https://www.youtube.com/watch?v={vid}"],
         capture_output=True, text=True)
@@ -39,7 +42,7 @@ def bajar_subs(vid, carpeta):
 
 
 def fecha(vid):
-    r = subprocess.run(["yt-dlp", "--skip-download", "--print", "%(upload_date)s",
+    r = subprocess.run(YTDLP + ["--skip-download", "--print", "%(upload_date)s",
                         f"https://www.youtube.com/watch?v={vid}"], capture_output=True, text=True)
     return r.stdout.strip()
 

@@ -10,6 +10,7 @@
 
 ### Registro
 
+- **2026-12-21 — YouTube bloquea subtítulos desde la nube:** Con www.youtube.com permitido, `yt-dlp --flat-playlist` lista los episodios, pero pedir subtítulos devuelve "Sign in to confirm you're not a bot" (IP de datacenter). No hay versión del podcast en Spotify/Apple encontrable. **Por qué importa:** para la tesis de Alianza hace falta que Sergio pegue las transcripciones o correr `execution/podcast_transcripts.py` en su computador; no intentar saltarse la verificación de bots.
 - **2026-12-21 — Respuestas de Sergio sobre el Endowment:**
   - **Renta Liquidez USD:** cuadra con Ahorros. Las entradas suman −392.768.496 (saldo inicial + retiro Cibest + adición). La rentabilidad de −38 M sale de que se retiraron 354,5 M.
   - **Neuberger / CBU7:** CBU7 se vendió el 23-nov-2026 a 142,4795 × 385, con neto USD 54.690,05 y comisión 164,56.

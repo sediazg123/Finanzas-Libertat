@@ -10,6 +10,19 @@
 
 ### Registro
 
+- **2026-12-21 — Respuestas de Sergio sobre el Endowment:**
+  - **Renta Liquidez USD:** cuadra con Ahorros. Las entradas suman −392.768.496 (saldo inicial + retiro Cibest + adición). La rentabilidad de −38 M sale de que se retiraron 354,5 M.
+  - **Neuberger / CBU7:** CBU7 se vendió el 23-nov-2026 a 142,4795 × 385, con neto USD 54.690,05 y comisión 164,56.
+  - **Dividendo DLTM:** se reinvirtió.
+  - **Posición Latam (DLTM):** responde a la tesis de Alianza Valores (Latam ×2–×3 al 2039). No se va a aumentar. Para 2027 el plan es llevar ~1.200 M (~USD 350k) al Endowment para diversificar, según se cumpla el presupuesto.
+  - **Meta del 15 %:** es en dólares, pero se mide en pesos porque los ingresos son en pesos. Se espera diversificar en monedas con clientes de Ecuador, Guatemala y Perú.
+  - **Comparación con 2025:** el Endowment rentó ~330 M.
+  - **Rentabilidad mensual (P3:P14):** sale de diferencias de saldos. Cada fin de mes la fórmula de P14 (total menos los meses anteriores) se copia al mes siguiente y el mes que cierra se congela como valor.
+  - **TRM (M4):** Sergio la actualiza a mano consultando dolar.setfx.co.
+  - **Caja esperada:** cierre de 2026 ≈ 997 M; diciembre de 2027 ≈ 2.000 M.
+  
+  **Por qué importa:** no reabrir estas preguntas. Cualquier recomendación de inversión se evalúa contra la meta en USD y el plan de diversificación de 2027.
+- **2026-12-21 — Misión periódica: tesis de inversión de Alianza Valores:** Sergio pide revisar los últimos 10 episodios del podcast "Alianza After Hours" (YouTube @comunicacionesalianza1056) y resumir la tesis de inversión. Debe repetirse de forma periódica. **Por qué importa:** es insumo para decidir las posiciones del Endowment. Hace falta una directiva y un script para traer las transcripciones.
 - **2026-12-21 — Endowment: corto plazo vs largo plazo:** Fiducuenta y Renta Liquidez son de **corto plazo**: plata para la operación de los próximos ~6 meses. Cibest Capital (Miami) es de **largo plazo**: no se espera usar en al menos 1 año. **Por qué importa:** para calcular runway y liquidez solo cuenta el corto plazo (Ahorros + Fiducuenta + Renta Liquidez). Cibest no se proyecta como caja operativa.
 - **2026-12-21 — Cruce Fiducuenta (Endowment) vs transferencias de Ahorros:** El libro de Fiducuenta y las transferencias de Ahorros con TIPO "Fiducuenta" cuadran mes a mes, salvo en enero (+100 M), junio (−120 M), julio (−179 M), octubre (−10 M) y noviembre (+18 M). Los retiros de Renta Liquidez USD de junio y julio aparecen en Ahorros con TIPO "Fiducuenta". **Por qué importa:** este cruce sirve como control semanal. Las diferencias hay que explicarlas con Sergio y Paula antes de dar el saldo como bueno.
 - **2026-12-21 — Compras "Por identificar" en la TC Nueva:** Las notificaciones de la tarjeta antigua le llegaban a Sergio, y él las reenviaba a Contabilidad indicando si eran gasto personal. Las de la TC Nueva llegan directo a contabilidad@libertat.co, así que ese filtro se perdió y las compras "Por identificar" van a aumentar. Sergio lo va a hablar con Paula. **Por qué importa:** en cada revisión semanal hay que listar las partidas "Por identificar" con fecha y valor, para que Sergio las reconozca rápido.

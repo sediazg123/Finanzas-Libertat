@@ -1,0 +1,16 @@
+# Infraestructura (CLAUDE.md)
+.tmp/
+.env
+credentials.json
+token.json
+
+# Datos financieros reales: nunca al repositorio
+*.xlsx
+*.xls
+*.xlsm
+*.csv
+*.pkl
+outputs/*
+!outputs/.gitkeep
+
+__pycache__/

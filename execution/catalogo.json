@@ -1,0 +1,46 @@
+{
+  "_nota": "Catálogo de normalización y clasificación usado por analisis_financiero.py. Editar aquí (no en el código) cuando aparezcan nuevas variantes o centros de costo.",
+
+  "hojas_movimientos": ["Cuenta de Ahorros", "Tarjeta de Credito Antigua", "Tarjeta Credito Nueva"],
+
+  "normalizar_cc": {
+    "MuRal": "Mural",
+    "CSC general": "CSC General",
+    "Banca Oportunidades": "Bancoldex",
+    "Banca de oportunidades": "Bancoldex",
+    "Inoovación Bancolombia": "Innovación Bancolombia",
+    "Banco popular SA": "Banco Popular"
+  },
+
+  "normalizar_tipo": {
+    "Prima de servicios": "Prima de Servicios",
+    "Invitacion": "Invitación",
+    "Viaticos": "Viáticos",
+    "Renta acciones Latam": "Renta Acciones Latam",
+    "Retención": "Retenciones"
+  },
+
+  "cc_gastos_operacionales": {
+    "Nomina": "Nómina",
+    "Prestacion Servicios": "Prestación de servicios",
+    "Gasto Personal": "Salario Sergio (Gasto Personal)",
+    "Administrativo": "Administrativo",
+    "Tech, equipos & Licencias": "Tech, equipos & licencias",
+    "Comercial": "Comercial",
+    "Certificaciones": "Certificaciones"
+  },
+
+  "proyecto_pago_tarjeta": "Tarjeta Credito",
+
+  "impuestos_costo": {
+    "ANTICIPO SIMPLE": "Anticipo SIMPLE",
+    "ICA": "ICA",
+    "GMF": "GMF (4x1000)"
+  },
+  "impuestos_paso": {
+    "IVA": "IVA neto (cobrado − pagado)",
+    "Rete IVA": "Rete IVA",
+    "Rete Fuente": "Retenciones",
+    "Retenciones": "Retenciones"
+  }
+}

@@ -1,0 +1,35 @@
+# Registro de Aprendizajes del Agente
+
+> Memoria persistente de Claude para este proyecto. Las reglas de cuándo y cómo registrar una entrada aquí viven en `CLAUDE.md` (sección "Aprendizajes del Agente"). Este archivo solo contiene el registro en sí.
+>
+> Formato de cada entrada:
+> ```
+> - **YYYY-MM-DD — [Tema corto]:** Descripción del aprendizaje en 1-3 líneas. **Por qué importa:** consecuencia práctica o cómo aplicarlo en el futuro.
+> ```
+> Orden: más recientes arriba. Si se supera ~25 entradas, consolida o promueve a la directiva correspondiente.
+
+### Registro
+
+- **2026-12-21 — El repositorio es la memoria del proyecto:** El proyecto vive en GitHub, en `sediazg123/finanzas-libertat`. El contenedor de la nube se reinicia y borra todo lo que no esté en el repositorio; ya pasó una vez y se perdió el trabajo. **Por qué importa:** al terminar cada tarea hay que hacer commit y push de directivas, scripts y `LEARNING.md`. Los datos reales (`.xlsx`, `.csv`, `outputs/`) están en `.gitignore` y nunca se suben.
+- **2026-12-18 — PPTO 2027 (archivo 2027, hoja "PPTO 2027"):** Ventas 2027 por 4.797 M. F. Bancolombia (blanco, filas 7-8) suma 1.297, las recompras (amarillo, filas 9-20) 2.000 y los nuevos (naranja, filas 21-28) 1.500. De los nuevos, 472 son un "plug" sin cliente asignado y todos caen en octubre. Errores encontrados:
+  - La celda T9 suma `O7:O16` y deja por fuera BCP, Bolivariano, BanRegio e IFS.
+  - Las celdas U8:U10 están escritas a mano y ya no se actualizan.
+  - BCP y BanRegio quedan sin costo.
+  - El IVA de diciembre suma caja.
+  - La TRM está metida dentro de las fórmulas.
+  
+  **Por qué importa:** con 148 M/mes de gasto operacional, el punto de equilibrio está en unos 2.700-2.900 M de ventas. Solo con F. Bancolombia la caja queda negativa desde agosto.
+- **2026-12-18 — Descargar el Excel original desde SharePoint:** `read_resource` con `?as=file` al final del URI `file:///` guarda el `.xlsx` binario completo, con colores y fórmulas, en una ruta local. Así se evita el corte de ~190.000 caracteres de la lectura como texto. **Por qué importa:** para analizar libros completos o leer colores de celda, siempre descargar el archivo con `?as=file` y procesarlo con openpyxl.
+- **2026-12-07 — `pd.NaT` pasa el filtro `isinstance(datetime)`:** Al filtrar las filas válidas con `isinstance(x, datetime)`, `pd.NaT` cuenta como fecha válida. Por eso las filas de cuadre de Paula ("Saldo Movimientos") se colaban como movimientos y duplicaban los totales. **Por qué importa:** filtrar con `pd.to_datetime(..., errors="coerce").notna()`. Además, cada hoja de Paula trae al final un bloque de cuadre (Saldo Movimientos vs Saldo SV) que no es un movimiento.
+- **2026-12-07 — Convenciones de registro de Paula:** Las ventas se registran sin IVA. El IVA cobrado va aparte como Impuestos/IVA en positivo y la Rete IVA en negativo. El pago de la tarjeta aparece en las dos hojas: en Ahorros en negativo y en la TC en positivo, ambos como Gastos/Administrativo/PROYECTO "Tarjeta Credito", así que neto da cero. Gasto Personal es el salario de Sergio; los "Reembolso" positivos son plata que Sergio devuelve. **Por qué importa:** estas reglas ya están en `execution/catalogo.json` y en `directives/analisis_financiero.md`. No clasificar por intuición.
+- **2026-12-07 — Script validado contra el consolidado manual:** `execution/analisis_financiero.py` reproduce peso a peso la hoja "Movimientos Consolidado" de enero a noviembre de 2026. **Por qué importa:** el consolidado del sábado ya no hace falta hacerlo a mano.
+- **2026-11-17 — Regla de oro: el Flujo de Caja original es solo lectura:** Sergio pidió de forma explícita no modificar `Resumen de Facturas 2026/2027 (Flujo de Caja).xlsx`. Todo lo nuevo va en un archivo aparte, nuevo e independiente. **Por qué importa:** nunca usar `sharepoint_upload_file` con `replace` ni editar esos libros; solo leerlos.
+- **2026-11-17 — Proceso real del flujo de caja (roles):** Cada viernes, Paula actualiza las hojas de Ahorros y de las tarjetas con todas las categorías y cuadra el saldo contra el banco. Los traslados entre cuentas, tarjetas y fondos los registra como "Transferencias entre Cuentas", así que no hay doble conteo. Los sábados, Sergio consolida a mano, rehace las tablas dinámicas y actualiza las proyecciones. **Por qué importa:** lo que se automatiza es la consolidación, el real por mes y las proyecciones, no la digitación de Paula.
+- **2026-11-17 — Dónde viven los archivos y cómo se accede:** Los libros vigentes están en el sitio de SharePoint del canal de Teams "Libertat Administrativo" (`/sites/LibertatAdminsitrativo/Documentos compartidos/Administrativo 2026/Archivos de seguimiento - Facturas y Pendientes/`):
+  - `Resumen de Facturas 2026 (Flujo de Caja) - 2.xlsx`: el año en curso.
+  - `Resumen de Facturas 2027 (Flujo de Caja).xlsx`: está en construcción.
+  
+  El conector Microsoft 365 no tiene el permiso `Team.ReadBasic.All`, pero sí `Sites.Read.All` y `Files.ReadWrite.All`. **Por qué importa:** buscar los archivos con `sharepoint_search` en vez de navegar por Teams.
+- **2026-08-05 — CLAUDE.md no se carga solo en Cowork:** A diferencia de Claude Code, Cowork no detecta `CLAUDE.md` por convención de archivo. **Por qué importa:** en Cowork hay que poner en "Folder instructions" algo como: "Lee y sigue `CLAUDE.md` en la raíz antes de cualquier tarea."
+
+<!-- Agrega nuevas entradas arriba de esta línea. -->

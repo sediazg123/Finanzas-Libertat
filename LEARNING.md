@@ -10,6 +10,13 @@
 
 ### Registro
 
+- **2026-12-21 — Ficha Fidurenta (corte 30-nov-2026):**
+  - **Duración:** 0,62 años, con 49 % a 1–3 años y 3,4 % a más de 5. Es más largo que Fiducuenta, pero sigue siendo de corto plazo.
+  - **Pacto de permanencia:** según el tipo, va de 30 a 359 días. Retirar antes cuesta entre 0,1 % y 1 %.
+  - **Rentabilidad y comisión del Tipo30:** comisión de 1,36 %. Rentó 11,8 % en el último mes, 13,6 % en 6 meses y 9,9 % en el último año, con volatilidad de 0,77 %.
+  
+  **Por qué importa:** es un escalón intermedio entre Fiducuenta y los TES. Rinde ~1–2 pp más, pero no sustituye la apuesta en TES a 10 años, que tiene ~10 veces más duración.
+- **2026-12-21 — Plan de caja 2027 (según Sergio):** en el PPTO 2027, el punto más bajo de caja es febrero, con ~492 M. Sergio quiere un colchón para imprevistos (demoras de pago, sobrecostos) y tiene ~70 M personales de respaldo. **Por qué importa:** la apuesta en TES largos no debe salir de la caja operativa mientras no se pase ese punto bajo.
 - **2026-12-21 — Ficha Fiducuenta (corte 30-nov-2026):**
   - **Riesgo de tasa casi nulo:** duración de 0,33 años; el 59 % vence a menos de 180 días y no hay nada a más de 5 años. Los TES de MinHacienda son solo el 7 %, y el 11 % está atado a la IBR.
   - **Sin riesgo cambiario:** el 11,6 % en dólares está cubierto con NDF, así que la exposición neta es de 0,28 %.

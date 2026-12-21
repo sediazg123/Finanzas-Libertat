@@ -65,3 +65,27 @@ Ubicación: canal de Teams "Libertat Administrativo" → Archivos → `Administr
 **Para qué sirve:** de aquí se alimentan las **3 tablas dinámicas de la pestaña "Flujo de caja"**.
 
 **Validación (21-dic-2026):** coincide peso a peso con la suma de las 3 hojas de enero a diciembre. Solo falta el último movimiento de Ahorros: el traslado a Fiducuenta del 18-dic por −55 M, que es una transferencia entre cuentas. `execution/analisis_financiero.py` reproduce este consolidado de forma automática.
+
+## Pestaña 6 — Endowment
+**Qué es:** todas las cuentas donde Libertat pone recursos a rentar.
+
+**Corto plazo (lado izquierdo):** recursos para la operación de los próximos ~6 meses.
+- **Fiducuenta 2475 (A2):** libro de movimientos. Las adiciones van en negativo y los retiros en positivo. Al final están el saldo actual (D148), la rentabilidad con `XIRR` (D150) y la rentabilidad en pesos (D151).
+- **Renta Liquidez COP 3992 (A153):** se usó como puente para enviar los recursos a Cibest (abril y mayo de 2026).
+- **Renta Liquidez USD 0437 (A181):** fondo en dólares. Hoy tiene saldo 0.
+- **Cuentas cerradas en 2026:**
+  - Bancolombia Panamá (A199).
+  - Renta Acciones Latam 1321 (A208) y 2142 (A224). Se liquidaron el 30-abr-2026 y ese dinero se llevó a Cibest.
+
+**Largo plazo — Cibest Capital, Miami (F17):** recursos que no se espera usar en al menos 1 año.
+- **F17:F44 — compras.** Precio × cantidad en USD, convertido a COP con la TRM de entrada (I19 = 3.640).
+- **F51:F59 — ventas.** Valoración actual de cada posición ("venta sin ejecutar", con fecha `TODAY()`) y ganancia en USD y COP. Las posiciones ya cerradas (Neuberger y CBU7) tienen el precio de venta fijo.
+- **K60/L60:** valor actual. **K61/L61:** valor invertido. **K62:L63:** ganancia y rentabilidad.
+
+**Cuadro resumen (G2:N11):** saldo, tasa efectiva anual, rentabilidad y peso de cada cuenta.
+- **Liquidez (M2):** Ahorros + Fiducuenta + Renta Liquidez.
+- **Endowment USD (M3):** Cibest.
+- **Neto total (H11).**
+- **TRM manual (M4).**
+
+**Rentabilidad mes a mes (O2:Q18):** valores escritos a mano mes por mes. Diciembre se calcula como el total del año menos los meses anteriores. También muestra la meta anual: 15 % sobre el monto inicial de 2026 (H14).

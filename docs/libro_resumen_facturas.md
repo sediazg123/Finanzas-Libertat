@@ -27,13 +27,14 @@ Ubicación: canal de Teams "Libertat Administrativo" → Archivos → `Administr
 
 **Estructura especial:**
 - **Fila 2:** saldo inicial del extracto al 31-dic del año anterior. No tiene RUBRO. El rótulo dice "SALDO FINAL 2024", pero es el de 2025.
-- **Al final de la hoja:** bloque de cuadre "Cuentas | Saldo Movimientos | Saldo Cuenta SV". Compara `=SUM(H2:H…)` con el saldo de la Sucursal Virtual y debajo muestra la diferencia. No es un movimiento.
+- **Al final de la hoja:** bloque de cuadre "Cuentas | Saldo Movimientos | Saldo Cuenta SV". Compara `=SUM(H2:H…)` con el saldo de la Sucursal Virtual y debajo muestra la diferencia. No es un movimiento. Es normal que haya diferencia: Bancolombia descuenta el saldo antes de mostrar el detalle del movimiento.
 
 ## Pestaña 3 — Tarjeta de Credito Antigua
 **Qué es:** los movimientos de la tarjeta de crédito "antigua" de Libertat. Sigue la **misma lógica y las mismas columnas** que Cuenta de Ahorros. Además tiene la columna J, COMPROBANTE, que casi nunca se usa.
 
 **Contexto:** Libertat tiene 2 tarjetas de crédito.
 - **Antigua:** se va a ir dejando de usar. La idea es **cancelarla en 2027**.
+- **Nota — Gasto Personal:** Libertat está en el Régimen SIMPLE y Sergio, como accionista, no puede ser empleado. Sus gastos personales (CC "Gasto Personal") funcionan como su sueldo.
 - **Nueva (LifeMiles):** está a nombre de Libertat, pero amparada a nombre de Sergio, para que las millas LifeMiles le sumen a él.
 
 **Particularidades de los datos:**

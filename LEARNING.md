@@ -10,6 +10,8 @@
 
 ### Registro
 
+- **2026-12-21 — Gasto Personal = "sueldo" de Sergio, por diseño (Régimen SIMPLE):** Libertat está en el Régimen SIMPLE, y en ese régimen Sergio, como accionista, no puede ser empleado. Por eso sus gastos personales se registran como CC "Gasto Personal" y hacen las veces de su sueldo, con eficiencia tributaria y de seguridad social como persona natural. **Por qué importa:** es una decisión deliberada, no un desorden. En los análisis se muestra como "Salario Sergio" dentro de gastos operacionales, sin recomendar convertirlo en nómina. Sí se puede opinar sobre el monto y su estabilidad mes a mes.
+- **2026-12-21 — Diferencias de cuadre con la Sucursal Virtual son normales:** Bancolombia, en la cuenta y en las tarjetas, aplica los cobros al saldo antes de mostrar el detalle del movimiento. Por eso, el viernes en que Paula actualiza, la suma del Excel y el saldo de la SV suelen diferir. **Por qué importa:** una diferencia de cuadre no es un error en sí misma. Solo hay que alertar si persiste de una semana a otra o si no se explica por movimientos pendientes de reflejar.
 - **2026-12-21 — Fuentes de información del proyecto (definidas por Sergio):**
   - Transcripciones de reuniones de Teams con Fernando Cuéllar (contador).
   - Correos con Fernando y con Paula Aldana (líder administrativa y financiera).

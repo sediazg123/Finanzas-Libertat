@@ -16,7 +16,12 @@
   - **Rentabilidad y comisión del Tipo30:** comisión de 1,36 %. Rentó 11,8 % en el último mes, 13,6 % en 6 meses y 9,9 % en el último año, con volatilidad de 0,77 %.
   
   **Por qué importa:** es un escalón intermedio entre Fiducuenta y los TES. Rinde ~1–2 pp más, pero no sustituye la apuesta en TES a 10 años, que tiene ~10 veces más duración.
-- **2026-12-21 — Plan de caja 2027 (según Sergio):** en el PPTO 2027, el punto más bajo de caja es febrero, con ~492 M. Sergio quiere un colchón para imprevistos (demoras de pago, sobrecostos) y tiene ~70 M personales de respaldo. **Por qué importa:** la apuesta en TES largos no debe salir de la caja operativa mientras no se pase ese punto bajo.
+- **2026-12-21 — Caja PPTO 2027 (versión con cifra de Paula):** Caja inicial de 964,1 M (dato de Paula en el chat de Teams, digitado a mano en B5). Por mes queda así:
+  - Puntos bajos: febrero 492 M, abril 488 M y **agosto 447 M, el mínimo del año**.
+  - Octubre sube a 2.488 M y diciembre cierra en 2.256 M.
+  - Ojo: el IVA de diciembre (−91,8) suma caja, un error que ya se sabía.
+
+  Sergio tiene ~70 M personales de respaldo. Los TES se negocian en lotes de 500 M nominales. **Por qué importa:** antes de octubre la caja operativa no alcanza para un lote de TES sin quedarse sin colchón.
 - **2026-12-21 — Ficha Fiducuenta (corte 30-nov-2026):**
   - **Riesgo de tasa casi nulo:** duración de 0,33 años; el 59 % vence a menos de 180 días y no hay nada a más de 5 años. Los TES de MinHacienda son solo el 7 %, y el 11 % está atado a la IBR.
   - **Sin riesgo cambiario:** el 11,6 % en dólares está cubierto con NDF, así que la exposición neta es de 0,28 %.

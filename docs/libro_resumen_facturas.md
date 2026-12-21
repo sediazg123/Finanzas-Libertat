@@ -43,3 +43,16 @@ Ubicación: canal de Teams "Libertat Administrativo" → Archivos → `Administr
 - Las suscripciones que se comparten entre proyectos se reparten en varias filas, una por centro de costo, con el concepto "Proveedor - Proyecto". Ejemplos: OpenAI, Kapso, Supabase.
 - **Fila 2:** saldo al 31-dic del año anterior.
 - **Al final de la hoja:** el cuadre "Saldo Tarjeta". Compara el saldo según movimientos con el "Saldo Disponible SV" de la Sucursal Virtual.
+
+## Pestaña 4 — Tarjeta Credito Nueva (LifeMiles)
+**Qué es:** los movimientos de la tarjeta nueva. Usa la **misma lógica que la Tarjeta Antigua**.
+
+**Para qué existe:** que las compras de Libertat le sumen millas LifeMiles a Sergio. Con la tarjeta antigua las millas se perdían porque no era de la franquicia LifeMiles.
+
+**Arranque:** comenzó en diciembre de 2026 (primer movimiento el 2-dic). La idea es que reciba poco a poco todos los cobros recurrentes de la antigua.
+
+**Particularidades de los datos:**
+- **Fila 2:** no tiene fecha. Dice RUBRO "SALDO INICIAL 2026" con 20.000.000, que es el cupo inicial.
+- **Columna CUENTA:** aparece escrita de dos formas, "Tarjeta Credito Nueva" y "Tarjeta de Credito Nueva". Para filtrar, usar la hoja de origen y no esa columna.
+- **Compras no identificadas:** las que todavía no se reconocen quedan como Gasto Personal con proveedor "Por identificar".
+- **Cuadre al final:** igual que la antigua, en la línea "Saldo Tarjeta" (saldo según movimientos frente al disponible en la Sucursal Virtual).

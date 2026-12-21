@@ -56,3 +56,12 @@ Ubicación: canal de Teams "Libertat Administrativo" → Archivos → `Administr
 - **Columna CUENTA:** aparece escrita de dos formas, "Tarjeta Credito Nueva" y "Tarjeta de Credito Nueva". Para filtrar, usar la hoja de origen y no esa columna.
 - **Compras no identificadas:** las que todavía no se reconocen quedan como Gasto Personal con proveedor "Por identificar".
 - **Cuadre al final:** igual que la antigua, en la línea "Saldo Tarjeta" (saldo según movimientos frente al disponible en la Sucursal Virtual).
+
+## Pestaña 5 — Movimientos Consolidado
+**Qué es:** la **unión de las 3 pestañas anteriores**: Cuenta de Ahorros, Tarjeta Antigua y Tarjeta Nueva. Tiene las mismas 9 columnas, de FECHA a CUENTA.
+
+**Quién y cuándo:** Sergio la arma copiando y pegando las 3 hojas como valores. No tiene fórmulas que la enlacen con ellas.
+
+**Para qué sirve:** de aquí se alimentan las **3 tablas dinámicas de la pestaña "Flujo de caja"**.
+
+**Validación (21-dic-2026):** coincide peso a peso con la suma de las 3 hojas de enero a diciembre. Solo falta el último movimiento de Ahorros: el traslado a Fiducuenta del 18-dic por −55 M, que es una transferencia entre cuentas. `execution/analisis_financiero.py` reproduce este consolidado de forma automática.

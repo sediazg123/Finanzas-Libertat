@@ -10,6 +10,17 @@
 
 ### Registro
 
+- **2026-12-21 — Fuentes de información del proyecto (definidas por Sergio):**
+  - Transcripciones de reuniones de Teams con Fernando Cuéllar (contador).
+  - Correos con Fernando y con Paula Aldana (líder administrativa y financiera).
+  - Chats del canal de Teams "Libertat Administrativo".
+  - El chat de WhatsApp "Libertat Contabilidad".
+  - Los archivos del canal (carpeta "Archivos de seguimiento - Facturas y Pendientes").
+  - Los podcasts Alianza Valores y Entre Amigos (YouTube) y otros de inversiones.
+  - Correos con Leonardo Rueda y Martha Orozco (Valores Bancolombia).
+  
+  **Por qué importa:** antes de concluir algo, cruzar con estas fuentes. WhatsApp no tiene conector: Sergio debe exportar el chat o pegarlo.
+- **2026-12-21 — Libro vigente 2026 y cómo leerlo:** El libro de trabajo ahora es `Resumen de Facturas 2026 - Dic TC2.xlsx`, en la misma carpeta del canal. Tiene la columna nueva "NIVEL DE CONFIANZA" en Ahorros y en la TC Nueva, y datos hasta el 18-dic. Un archivo recién subido puede no aparecer en `sharepoint_search` porque el índice tarda. **Por qué importa:** leerlo por ruta con `read_resource`: `file:///<driveId del sitio>/Administrativo 2026/Archivos de seguimiento - Facturas y Pendientes/<nombre>.xlsx?as=file`, omitiendo "Documentos compartidos". El driveId del sitio es `b!o4eweXJCZ0q__CLPulAxeaUNXTGbOihFvyAXjWv-a-gRlKRX1X1XQbkuScoIPr6N`.
 - **2026-12-21 — El repositorio es la memoria del proyecto:** El proyecto vive en GitHub, en `sediazg123/finanzas-libertat`. El contenedor de la nube se reinicia y borra todo lo que no esté en el repositorio; ya pasó una vez y se perdió el trabajo. **Por qué importa:** al terminar cada tarea hay que hacer commit y push de directivas, scripts y `LEARNING.md`. Los datos reales (`.xlsx`, `.csv`, `outputs/`) están en `.gitignore` y nunca se suben.
 - **2026-12-18 — PPTO 2027 (archivo 2027, hoja "PPTO 2027"):** Ventas 2027 por 4.797 M. F. Bancolombia (blanco, filas 7-8) suma 1.297, las recompras (amarillo, filas 9-20) 2.000 y los nuevos (naranja, filas 21-28) 1.500. De los nuevos, 472 son un "plug" sin cliente asignado y todos caen en octubre. Errores encontrados:
   - La celda T9 suma `O7:O16` y deja por fuera BCP, Bolivariano, BanRegio e IFS.

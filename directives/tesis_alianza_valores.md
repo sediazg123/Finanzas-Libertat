@@ -12,7 +12,16 @@ Alianza Valores a partir de los últimos 10 episodios del podcast y contrastarla
   a SharePoint (carpeta Podcasts del canal Libertat Administrativo) para que Claude los lea con el conector.
 - Estado del Endowment (pestaña Endowment del libro Resumen de Facturas vigente).
 
-## Herramienta
+## Flujo acordado (2026-12-21): Duet baja, Finanzas analiza
+- **Claude Duet** (corre en el PC de Sergio, YouTube no lo bloquea) baja las transcripciones y las sube como .txt
+  a SharePoint: `Administrativo 2026/Podcasts/` del canal Libertat Administrativo
+  (URI: `file:///b!o4eweXJCZ0q__CLPulAxeaUNXTGbOihFvyAXjWv-a-gRlKRX1X1XQbkuScoIPr6N/Administrativo 2026/Podcasts`).
+  Nombre: `AAAA-MM-DD - AAH NNN - <título>.txt` y `AAAA-MM-DD - Entre Amigos - <título>.txt`.
+- Duet tiene programada la subida mensual: día 1 de cada mes, ~3:17 PM, desde el 1-ene-2027 (Alianza + Entre Amigos).
+- **Esta sesión** lista la carpeta con `read_resource`, lee los episodios nuevos (subagentes en paralelo, ~3 por lector)
+  y produce el informe. No hace falta que Sergio copie nada.
+
+## Herramienta (respaldo)
 `python -I execution/podcast_transcripts.py 10` → `.tmp/podcast/<fecha>_<id>.txt` + `indice.tsv`.
 
 ## Pasos

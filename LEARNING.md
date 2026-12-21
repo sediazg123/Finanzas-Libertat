@@ -10,6 +10,7 @@
 
 ### Registro
 
+- **2026-12-21 — Podcasts: Duet baja, Finanzas analiza (flujo que funcionó):** Claude Duet corre en el PC de Sergio y sube las transcripciones a SharePoint, en `Administrativo 2026/Podcasts`; esta sesión las lee con `read_resource`, usando 4 subagentes en paralelo de ~3 episodios cada uno (~2 min). La primera tesis quedó en `docs/podcasts/tesis_alianza_2026-12.md`. **Por qué importa:** es el camino para todas las revisiones periódicas. Duet sube los episodios nuevos el día 1 de cada mes. Los pronósticos de corto plazo de Alianza cambian mucho; hay que pesar la dirección de largo plazo, no los niveles.
 - **2026-12-21 — YouTube bloquea subtítulos desde la nube:** Con www.youtube.com permitido, `yt-dlp --flat-playlist` lista los episodios, pero pedir subtítulos devuelve "Sign in to confirm you're not a bot" (IP de datacenter). No hay versión del podcast en Spotify/Apple encontrable. **Por qué importa:** para la tesis de Alianza hace falta que Sergio pegue las transcripciones o correr `execution/podcast_transcripts.py` en su computador; no intentar saltarse la verificación de bots.
 - **2026-12-21 — Respuestas de Sergio sobre el Endowment:**
   - **Renta Liquidez USD:** cuadra con Ahorros. Las entradas suman −392.768.496 (saldo inicial + retiro Cibest + adición). La rentabilidad de −38 M sale de que se retiraron 354,5 M.

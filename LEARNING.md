@@ -10,6 +10,12 @@
 
 ### Registro
 
+- **2026-12-21 — Ficha Fiducuenta (corte 30-nov-2026):**
+  - **Riesgo de tasa casi nulo:** duración de 0,33 años; el 59 % vence a menos de 180 días y no hay nada a más de 5 años. Los TES de MinHacienda son solo el 7 %, y el 11 % está atado a la IBR.
+  - **Sin riesgo cambiario:** el 11,6 % en dólares está cubierto con NDF, así que la exposición neta es de 0,28 %.
+  - **Costo y rentabilidad:** comisión del 1,51 % E.A. Rentó 10,8 % E.A. el último mes y 9,7 % en el último año. Retiro con preaviso de 3 días hábiles.
+  
+  **Por qué importa:** Fiducuenta no captura la valorización de los TES a 10 años. Su rentabilidad sigue a las tasas cortas, así que baja cuando el BanRep recorta. Para la caja operativa es el vehículo correcto; la apuesta de duración va en otra parte.
 - **2026-12-21 — Podcasts: Duet baja, Finanzas analiza (flujo que funcionó):** Claude Duet corre en el PC de Sergio y sube las transcripciones a SharePoint, en `Administrativo 2026/Podcasts`; esta sesión las lee con `read_resource`, usando 4 subagentes en paralelo de ~3 episodios cada uno (~2 min). La primera tesis quedó en `docs/podcasts/tesis_alianza_2026-12.md`. **Por qué importa:** es el camino para todas las revisiones periódicas. Duet sube los episodios nuevos el día 1 de cada mes. Los pronósticos de corto plazo de Alianza cambian mucho; hay que pesar la dirección de largo plazo, no los niveles.
 - **2026-12-21 — YouTube bloquea subtítulos desde la nube:** Con www.youtube.com permitido, `yt-dlp --flat-playlist` lista los episodios, pero pedir subtítulos devuelve "Sign in to confirm you're not a bot" (IP de datacenter). No hay versión del podcast en Spotify/Apple encontrable. **Por qué importa:** para la tesis de Alianza hace falta que Sergio pegue las transcripciones o correr `execution/podcast_transcripts.py` en su computador; no intentar saltarse la verificación de bots.
 - **2026-12-21 — Respuestas de Sergio sobre el Endowment:**

@@ -214,3 +214,19 @@ La maneja Paula. Columnas:
 - Libertat no le debe nada a ningún colaborador.
 
 **Cruce con Movimientos Consolidado:** los movimientos con TIPO "Anticipo" suman 66,6 M en 120 movimientos, frente a 61,4 M del control. Hay una diferencia de 5,2 M por explicar (¿anticipos de 2025, devoluciones o TIPO mal asignado?).
+
+## Pestañas 12–14 — General, Nómina 2026 y Nómina 2027 (22-dic-2026)
+- **General:** son notas sueltas de Sergio. No se revisa.
+- **Nómina 2026 y 2027:** son simulaciones que hace Sergio para proyectar el costo de nómina. Las sobrepondera a propósito para que el análisis sea más conservador.
+- **Hay dos versiones de "Nómina 2027" y no coinciden:**
+  - En el libro 2026: 102,9 M/mes, con Valentina y Andrés en Growth.
+  - En el libro 2027: 104,1 M/mes, con Santi y Natalia. **Esta es la que alimenta el PPTO 2027**: B56 = H22 × 1,12 en enero.
+- **Cómo el PPTO 2027 arma la nómina mes a mes (caja):**
+  - Enero: base × 1,12.
+  - Febrero: se suman las cesantías de quienes ya estaban en nómina.
+  - Junio y diciembre: base × 1,5, por las primas. Como se aplica también a los de prestación de servicios, ya es conservador.
+  - Total del año: 1.403 M. La hoja calcula un "Total Costo" causado de 1.470 M.
+- **Observaciones para validar con Fernando:**
+  - **Seguridad social (H21):** se calcula como el 15 % de los salarios de nómina. El piso es ~16,5 %: pensión 12 %, caja 4 % y ARL ~0,5 %. Si aplican salud del 8,5 % e ICBF/SENA del 5 %, por la Ley de Rescate o por no tener la exoneración, sube a ~30 %. Eso serían ~+12 M/mes.
+  - **Aumentos:** se usa una inflación del 7 %, pero el salario mínimo 2027 sube 10,1 % y el auxilio de transporte 18,1 %. Pesa en los salarios cercanos al mínimo (asistente).
+  - **Reserva de liquidación 2027:** con ~80 M/mes de salarios de nómina en 2027, un mes de salarios son ~80 M.

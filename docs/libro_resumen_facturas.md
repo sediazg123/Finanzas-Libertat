@@ -231,3 +231,23 @@ La maneja Paula. Columnas:
   - **Seguridad social (H21):** se calcula como el 15 % de los salarios de nómina. El piso es ~16,5 %: pensión 12 %, caja 4 % y ARL ~0,5 %. Si aplican salud del 8,5 % e ICBF/SENA del 5 %, por la Ley de Rescate o por no tener la exoneración, sube a ~30 %. Eso serían ~+12 M/mes.
   - **Aumentos:** se usa una inflación del 7 %. Si el decreto del salario mínimo 2027 sube más que eso, hay que ajustar los salarios cercanos al mínimo (asistente, Natalia) y el auxilio de transporte. **Pendiente: verificar la cifra oficial, no la conozco.**
   - **Reserva de liquidación 2027:** con ~80 M/mes de salarios de nómina en 2027, un mes de salarios son ~80 M.
+
+## Pestañas 15–17 (22-dic-2026)
+- **15 Info Adicional:** guarda información del Régimen SIMPLE (tarifas y demás). Es de referencia y no se revisa.
+- **16 Presupuesto Clientes:** son bolsas prepagadas por clientes. Paula lleva aquí el control de cuánto se ha gastado de cada una.
+  - **Vero bolsa 30M (Bancolombia):** quedan 0,39 M disponibles, prácticamente ejecutada.
+  - **GACSD:** ejecutada.
+  - **Fundación BI (USD, corte 16-dic):** se han ejecutado USD 7.649 y quedan USD 8.863 de 2026, el 54 % de la bolsa. A eso se suma la nueva bolsa de Chisec: 5.000 usuarios × USD 2,50. **Es un pasivo con el cliente (servicio por entregar).**
+  - **MuRal, bolsa de incentivos:**
+    - Desglose de la hoja: 120 M facturados − 15 % SIMPLE − 15 % fee = 84 M disponibles.
+    - Gastado según la hoja: solo 1,1 M en bonos D1, con registro hasta septiembre.
+    - **Está desactualizada:** según la FE 312, la bolsa de incentivos (80,7 M) se cerró en diciembre.
+    - El SIMPLE se calcula al 15 %, más alto que la tarifa efectiva (~13 %). Es un criterio conservador.
+- **17 CC y Activos Fijos:** muestra los centros de costo antiguos (columnas A–C) y un inventario de 57 activos por 41,4 M (columnas G–L).
+  - **El último registro es del 15-may-2025.** Sergio confirma que nadie lo revisa y que está desactualizado.
+  - **Faltan las compras de equipos de 2026** que aparecen en Movimientos Consolidado (TIPO "Equipo/s"):
+    - PC de Luis David por 2,6 M (jun).
+    - Mac de Sergio Alejandro por 5,0 M (nov–dic).
+    - Disco duro de José Miguel por 1,0 M (sep).
+  - Siguen como poseedores personas que ya no están en el equipo (Daniel Moreno, Alejandra Ballesteros, Karol Hurtado, Oscar Castro, Franky Cardona, Santiago Camargo, Verónica Tamayo).
+  - El celular de Sergio (4,65 M, oct) se registró como Gasto Personal: está bien que no figure como activo de Libertat.

@@ -194,3 +194,23 @@ La maneja Paula. Columnas:
 - **Cruce con el presupuesto de diciembre del Flujo de caja:**
   - Banco Popular por ~56 M (FE313 + FE291), Banregio 5,5 M, BCP 28,8 M y FE316 por 5 M no están en la proyección de diciembre. Son caja adicional en diciembre o enero.
   - Banco de Occidente por 4,5 M sí está proyectado en diciembre, pero la factura todavía no se ha emitido.
+- **Respuestas de Sergio (22-dic):**
+  - Banco Popular (~56 M), BCP (28,8 M) y Banregio se facturan en 2026, pero el pago entra en enero; ya están en el PPTO 2027, en enero.
+  - El webinar de Banco de Occidente se cayó y pasa a 2027. Ojo: el presupuesto de diciembre del Flujo de caja todavía lo cuenta (4,5 M).
+  - Cuscatlán, Banco del Pacífico y CAF se cayeron. "Centro de Inclusión Financiera" no se sabe qué es.
+  - Las filas en blanco son recordatorios provisionales de Paula y suelen quedar desactualizadas. **No se deben usar como pipeline.**
+
+## Pestaña 10 — Control Anticipos (revisada 22-dic-2026; corte de Paula: 18-dic)
+**Estructura:**
+- Resumen general (fila 6).
+- Sección 1: análisis por persona (filas 9-37).
+- Sección 2: detalle por anticipo (fila 41 en adelante), con gastos por tipo (alojamiento, alimentación, transporte, compras, otros), estado y nota.
+
+**Cómo leer el saldo:** positivo significa que el colaborador le debe a Libertat; negativo, que Libertat le debe al colaborador. Todo se calcula con fórmulas.
+
+**Cifras al corte:**
+- 102 anticipos por 61,4 M girados, de los cuales 45,7 M ya están legalizados.
+- Saldo a favor de Libertat: 12,16 M, repartido en 19 personas. De eso, 10,8 M todavía no tiene soporte de gastos.
+- Libertat no le debe nada a ningún colaborador.
+
+**Cruce con Movimientos Consolidado:** los movimientos con TIPO "Anticipo" suman 66,6 M en 120 movimientos, frente a 61,4 M del control. Hay una diferencia de 5,2 M por explicar (¿anticipos de 2025, devoluciones o TIPO mal asignado?).

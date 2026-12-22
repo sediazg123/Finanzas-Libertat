@@ -143,6 +143,8 @@ Ubicación: canal de Teams "Libertat Administrativo" → Archivos → `Administr
 - **Pago del CSC:** ya entró a Fiducuenta. Queda pendiente consolidarlo.
 - **Etiqueta de la fila 69:** Libertat sale de Sistema B este año.
 - **AC86, "Dividendos":** 13.175.129 al mes son los gastos personales promedio de Sergio, que él toma como el costo empresa de su salario si Libertat estuviera en régimen ordinario. Todo lo que el Gasto Personal pase de esa cifra lo considera dividendo.
+- **X80, deuda de TC:** los −40 M son el cupo total de las 2 tarjetas; la deuda se calcula como cupo menos disponible. Sergio corrigió un error en esa fórmula. El valor de noviembre (W80) lo escribe a mano para que cuadre el control AD91 a mitad de mes, por el rezago de Bancolombia. A fin de mes el control cuadra solo. Cuando se cancele la TC Antigua o cambie el cupo, hay que actualizar los 40 M.
+- **AA82, reserva de liquidación (−16 M = 4 M × 2 × 2):** es para liquidar e indemnizar a todo el equipo si llegara a hacer falta. Sergio la estima como el costo mensual de la nómina. El equipo pasó a nómina en noviembre de 2026; debe subir en 2027.
 - **AA83, "Accionistas 2 %":** reserva para Raúl (líder de producto), que tiene un vesting acordado de 1 % al año hasta llegar al 5 %. En diciembre de 2026 completa el 2 %. El acuerdo no está formalizado.
 
 ## Pestaña 8 — Comparativos (revisada 22-dic-2026)

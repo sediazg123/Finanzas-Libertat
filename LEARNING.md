@@ -10,6 +10,13 @@
 
 ### Registro
 
+- **2026-12-22 — Comparativos es la vista personal de márgenes de Sergio:** La pestaña 8 es para su uso personal. Revisa ahí que los márgenes se mantengan y busca entender qué pasó cada año. Quiere que Claude haga ese análisis a futuro. Línea base al 22-dic (2026 incluye el presupuesto de diciembre):
+  - **Margen bruto:** pasó de 73 % en 2021 a 85 % en 2025 y 82 % en 2026.
+  - **Gasto operacional sobre ventas:** 18 % en 2023, 44 % en 2025 y 45 % en 2026.
+  - **Margen operacional:** 40,5 % en 2025 y 36,6 % en 2026.
+  - **Margen neto:** 35,6 % en 2025 y 13,8 % en 2026. La caída de 954 M se explica por −564 M de lo operativo, −509 M del Endowment y +120 M de impuestos.
+
+  **Por qué importa:** en cada cierre (mensual o trimestral) hay que comparar contra esta línea base y explicar las variaciones por causa: ventas, mezcla de clientes, gasto fijo, Endowment e impuestos.
 - **2026-12-22 — Criterios de Sergio para leer el Flujo de caja:**
   - **Presupuesto = Real:** al cerrar cada mes deja ambas columnas iguales, a propósito. El presupuesto original de 2027 vive en la pestaña "PPTO 2027" y no se toca.
   - **Salario contra dividendo:** su "salario equivalente" son 13.175.129 al mes (sus gastos promedio). Lo que el Gasto Personal pase de eso lo toma como dividendo.

@@ -136,4 +136,30 @@ Ubicación: canal de Teams "Libertat Administrativo" → Archivos → `Administr
 3. **AM20 ("Otros", % costo / ventas)** usa `SUM(AC13:AC33)/AC6` (ventas reales sobre ventas reales) en vez de `AL20/AJ21`. Por eso marca 36,3 % en lugar de ~6,4 %, y AM21 suma 47,9 % en lugar de ~18,1 %.
 4. **La deuda de TC de diciembre (X80)** lleva −40 M escritos a mano. Noviembre (W80) también está a mano.
 5. **Etiqueta desactualizada:** la fila 69 dice "Certificaciones: B, Andi, Sistema B". En el PPTO 2027 dice "Andi, ISO 27001".
-6. **No hay comparación de presupuesto contra real** en los meses cerrados: el presupuesto original se sobrescribió con el real.
+6. **Cómo trabaja Sergio los meses** (respuesta del 22-dic): el año arranca con todos los meses proyectados y las columnas de Real en cero. Durante el mes llena el Real con las tablas dinámicas. Al cerrar el mes pega todo como valores y deja Presupuesto = Real, para que la proyección de los meses siguientes parta del cierre. Por eso se pierde el presupuesto original. **En 2027 eso se resuelve con la pestaña "PPTO 2027"**, que guarda el presupuesto original sin tocar.
+
+**Respuestas de Sergio (22-dic):**
+- **Hallazgos 2 y 3:** corregidos por Sergio.
+- **Pago del CSC:** ya entró a Fiducuenta. Queda pendiente consolidarlo.
+- **Etiqueta de la fila 69:** Libertat sale de Sistema B este año.
+- **AC86, "Dividendos":** 13.175.129 al mes son los gastos personales promedio de Sergio, que él toma como el costo empresa de su salario si Libertat estuviera en régimen ordinario. Todo lo que el Gasto Personal pase de esa cifra lo considera dividendo.
+- **AA83, "Accionistas 2 %":** reserva para Raúl (líder de producto), que tiene un vesting acordado de 1 % al año hasta llegar al 5 %. En diciembre de 2026 completa el 2 %. El acuerdo no está formalizado.
+
+## Pestaña 8 — Comparativos (revisada 22-dic-2026)
+Estado de resultados anual: 2021–2025 histórico (escrito a mano), 2026 tomado del total presupuestado de Flujo de caja (columna AA) y 2027–2029 proyectado.
+
+**Columnas:**
+- O:X: análisis vertical, cada rubro como % de las ventas.
+- Z:AG: análisis horizontal, crecimiento año contra año.
+- Fila 1: caja acumulada.
+
+**Hallazgos (solo lectura):**
+1. **La proyección 2027–2029 no conversa con el PPTO 2027.**
+   - Las ventas crecen al ritmo de 2025 (AC4 = +54,6 % anual): 2027 da 3.859, 2028 da 5.966 y 2029 da 9.221. En 2026 las ventas cayeron −31,5 %, y el PPTO 2027 dice 4.828.
+   - Los costos de ventas se proyectan con el promedio 2021–25 sobre ventas, y el gasto operacional con el % de 2025 (S66 = 44 %).
+2. **El SIMPLE se proyecta como 30 % de la utilidad** (J71 = J67 × 0,3). El SIMPLE se calcula sobre los ingresos brutos, no sobre la utilidad. En 2026 fue 13 % de las ventas.
+3. **"Otros ingresos" (rentabilidad del Endowment) se calcula como 10 % de la fila 1.** La fila 1 parte de 2026 con solo la utilidad neta acumulada (345 M) e ignora los ~3.000 M que ya existen. Por eso la rentabilidad proyectada queda muy baja: 35 M en 2027.
+4. **2026 por cliente está incompleto.** Solo están enlazados el CSC Sin Fronteras (al CSC General) y "Bancolombia", que solo trae a Mural y deja fuera a Formador de Formadores (106,6 M). Experian, Bi, Fasecolda y los demás no tienen fila. El total sí cuadra porque I4 se toma directo del total.
+5. **AD36:AD38 tienen #REF!:** las fórmulas de crecimiento de costos de 2026 dicen `=H36/#REF!-1`.
+6. **La columna M ("Total") suma solo 2021–2025** y deja fuera 2026.
+7. **Gastos operacionales 2026 (I66):** excluyen los "dividendos" de AC86. Es coherente con el criterio de Sergio. En 2025 la fila 76 muestra una recompra o dividendos de −150 M.

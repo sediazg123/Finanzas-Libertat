@@ -10,6 +10,12 @@
 
 ### Registro
 
+- **2026-12-22 — Criterios de Sergio para leer el Flujo de caja:**
+  - **Presupuesto = Real:** al cerrar cada mes deja ambas columnas iguales, a propósito. El presupuesto original de 2027 vive en la pestaña "PPTO 2027" y no se toca.
+  - **Salario contra dividendo:** su "salario equivalente" son 13.175.129 al mes (sus gastos promedio). Lo que el Gasto Personal pase de eso lo toma como dividendo.
+  - **Raúl:** tiene un vesting de 1 % al año hasta llegar al 5 %; en diciembre de 2026 completa el 2 %. Se provisiona como "Accionistas 2 %" sobre el total de recursos. El acuerdo no está formalizado (asunto legal personal de Raúl; no opinar más allá de remitirlo a un abogado o a Fernando).
+  
+  **Por qué importa:** no tratar Presupuesto = Real como un error. La utilidad "nueva" depende del criterio de salario contra dividendo.
 - **2026-12-22 — Flujo de caja: el cash inicial de 2027 es el presupuesto de diciembre:**
   - Los 964,1 M del PPTO 2027 son `Flujo de caja!X83`, la Liquidez Caja *presupuestada* para diciembre. Supone que el CSC (381 M) y otros ~80 M entran antes del 31-dic. El real al 21-dic es 413 M.
   - "Liquidez Caja" (fila 83) = Ahorros + Fiducuenta. El Endowment de la fila 82 (`Endowment!M3`) no incluye Fiducuenta.

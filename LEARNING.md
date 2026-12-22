@@ -10,6 +10,17 @@
 
 ### Registro
 
+- **2026-12-22 — Cerebro financiero: ritmo semanal y fuentes:**
+  - **Rol:** Sergio quiere que Claude sea el analista financiero principal, enfocado en Movimientos Consolidado, Flujo de caja y Endowment. Quiere análisis, no automatizaciones.
+  - **Revisión semanal:** los **lunes a las 7:40 a. m. de Colombia**, con la tarea `trig_01KehuFfK2SoimVtRJvStgqC`, que dispara en esta misma sesión. No sábados, porque ese día el PC de Sergio suele estar apagado.
+  - **Dónde vive:** la directiva está en `directives/cerebro_financiero.md` y la memoria en `estado/`.
+  - **Duet:** le pregunta a esta sesión lo financiero.
+  - **Valores Bancolombia:** está en Outlook › Administrativo › "Valores Bancolombia" (lrueda@, mrorozco@, ritrojas@ bancolombia.com.co).
+  - **Fernando:** escribe desde contadorfernandocuellar@gmail.com.
+  - **Históricos:** `Movimientos Historicos.xlsx` y `Estados Financieros Oficiales por año/` están en la carpeta de seguimiento del canal.
+
+  **Por qué importa:** cualquier sesión arranca leyendo `estado/`. Los datos crudos nunca se suben.
+- **2026-12-22 — Excel (caja) contra EEFF (causación):** los ingresos del Excel cuadran con los EEFF en 2021 y 2024. En 2022/2023 hay un corte de ±9,6 y en 2025 una diferencia de −111 por la cartera al cierre. El impuesto oficial de 2025 fue de 761,5 (20 % de los ingresos), contra 47,8 en 2024. **Por qué importa:** para márgenes oficiales se usan los EEFF; el Excel sirve para la mezcla y el detalle. El impuesto de 2025 queda pendiente de explicar con Fernando.
 - **2026-12-22 — Comparativos es la vista personal de márgenes de Sergio:** La pestaña 8 es para su uso personal. Revisa ahí que los márgenes se mantengan y busca entender qué pasó cada año. Quiere que Claude haga ese análisis a futuro. Línea base al 22-dic (2026 incluye el presupuesto de diciembre):
   - **Margen bruto:** pasó de 73 % en 2021 a 85 % en 2025 y 82 % en 2026.
   - **Gasto operacional sobre ventas:** 18 % en 2023, 44 % en 2025 y 45 % en 2026.

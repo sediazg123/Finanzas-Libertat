@@ -10,6 +10,11 @@
 
 ### Registro
 
+- **2026-12-22 — Flujo de caja: el cash inicial de 2027 es el presupuesto de diciembre:**
+  - Los 964,1 M del PPTO 2027 son `Flujo de caja!X83`, la Liquidez Caja *presupuestada* para diciembre. Supone que el CSC (381 M) y otros ~80 M entran antes del 31-dic. El real al 21-dic es 413 M.
+  - "Liquidez Caja" (fila 83) = Ahorros + Fiducuenta. El Endowment de la fila 82 (`Endowment!M3`) no incluye Fiducuenta.
+  
+  **Por qué importa:** si el pago del CSC se corre a enero, cambia el arranque de caja de 2027. Hay que confirmar la fecha con Sergio y Paula. El detalle completo y los errores de la columna AE están en `docs/libro_resumen_facturas.md`.
 - **2026-12-21 — Ficha Fidurenta (corte 30-nov-2026):**
   - **Duración:** 0,62 años, con 49 % a 1–3 años y 3,4 % a más de 5. Es más largo que Fiducuenta, pero sigue siendo de corto plazo.
   - **Pacto de permanencia:** según el tipo, va de 30 a 359 días. Retirar antes cuesta entre 0,1 % y 1 %.

@@ -89,3 +89,51 @@ Ubicación: canal de Teams "Libertat Administrativo" → Archivos → `Administr
 - **TRM manual (M4).**
 
 **Rentabilidad mes a mes (O2:Q18):** valores escritos a mano mes por mes. Diciembre se calcula como el total del año menos los meses anteriores. También muestra la meta anual: 15 % sobre el monto inicial de 2026 (H14).
+
+## Pestaña 7 — Flujo de caja (revisada 22-dic-2026, versión Dic TC2)
+
+**Estructura de columnas.** Hay dos columnas por mes, B:Y, una de Presupuesto y otra de Real. Después vienen:
+- AA: total del presupuesto.
+- AC: total real.
+- AB y AD: porcentaje sobre ventas.
+- AE: margen por cliente (es `1 - costo/venta`; las filas 35 y siguientes tienen el "CV").
+
+**Cómo se llenan los meses.** Los meses cerrados están pegados como valores y el Presupuesto quedó igual al Real. El mes en curso (diciembre) toma el Real con `GETPIVOTDATA` de 3 tablas dinámicas que salen de Movimientos Consolidado:
+- V95: ingresos por CC.
+- X95: costos y gastos por CC.
+- Z95: impuestos por TIPO.
+
+**Estructura de filas.**
+1. **Ventas (6-33):** Cash Inicial (5) y ventas por cliente.
+2. **Costos de ventas (35-62):** costos por cliente, en el mismo orden que las ventas.
+3. **Resultado operativo:** Utilidad Bruta (63), Gastos Operacionales (64-70), Ganancia antes de impuestos (71), Impuestos (72-76: SIMPLE, Distritales, GMF, IVA) y Utilidad Operativa (77).
+4. **Endowment y resultado total:** Rentabilidad del Endowment (78, sale de Endowment!P14) y Utilidad Total (79).
+5. **Liquidez:** Deuda de TC (80), Total Recursos (81), Endowment (82, sale de `Endowment!M3`, que no incluye Fiducuenta) y **Liquidez Caja (83)**. La Liquidez Caja es la caja operativa: Ahorros más Fiducuenta.
+
+**Controles que ya existen y funcionan:**
+- AD91 compara la liquidez del Excel con la de Endowment!H11. El 21-dic la diferencia era de −0,28 M.
+- AE96 y AE97 comparan la tabla dinámica contra Movimientos Consolidado y contra la Utilidad Operativa de diciembre. Ambas dan 0.
+
+**Bloque de resultado (AA81:AD89):**
+- Reserva de liquidación: −16 M.
+- "Accionistas 2 %": −2 % de los recursos.
+- "Dividendos": la parte de Gasto Personal que pasa de 13.175.129 al mes se suma de vuelta, para calcular una "Utilidad Operativa Nueva" (521 M, 20,9 %).
+
+**Hallazgos (solo lectura; no se modificó nada):**
+1. **El cash inicial de 2027 depende del presupuesto de diciembre.** X83 (presupuesto de diciembre) da 964,1 M, la cifra que se usa como cash inicial del PPTO 2027. Para llegar a ella deben entrar ~460 M más antes del 31-dic: CSC 381,1 M (X7 = 1.511.583.243 × 0,3 / 1,19), más Bi Guatemala, Experian y otros. El Real al 21-dic va en 413,3 M (Y83).
+2. **Columna AE desalineada.** La fórmula de margen apunta a la fila de costo equivocada en estos clientes:
+
+   | Fila | Cliente | Apunta a | Debería apuntar a | Efecto |
+   |---|---|---|---|---|
+   | 13 | Bi Guatemala | AE41 (GACSD) | AE42 | Muestra #DIV/0; su margen real es ~93 % |
+   | 24 | BanRegio | AE56 | AE53 | |
+   | 25 | Andi | AE57 | AE54 | |
+   | 26 | KPMG | AE62 (Fasecolda) | AE55 | Muestra 68,7 %; el real es ~84 % |
+   | 29 | Daviplata | AE62 | AE58 | |
+   | 30 | Mina Camino Rojo | AE63 | AE59 | |
+   | 31 | Casa Luker | AE64 | AE60 | |
+   | 32 | IFS | AE66 | AE61 | |
+3. **AM20 ("Otros", % costo / ventas)** usa `SUM(AC13:AC33)/AC6` (ventas reales sobre ventas reales) en vez de `AL20/AJ21`. Por eso marca 36,3 % en lugar de ~6,4 %, y AM21 suma 47,9 % en lugar de ~18,1 %.
+4. **La deuda de TC de diciembre (X80)** lleva −40 M escritos a mano. Noviembre (W80) también está a mano.
+5. **Etiqueta desactualizada:** la fila 69 dice "Certificaciones: B, Andi, Sistema B". En el PPTO 2027 dice "Andi, ISO 27001".
+6. **No hay comparación de presupuesto contra real** en los meses cerrados: el presupuesto original se sobrescribió con el real.

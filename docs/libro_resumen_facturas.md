@@ -165,3 +165,32 @@ Estado de resultados anual: 2021–2025 histórico (escrito a mano), 2026 tomado
 5. **AD36:AD38 tienen #REF!:** las fórmulas de crecimiento de costos de 2026 dicen `=H36/#REF!-1`.
 6. **La columna M ("Total") suma solo 2021–2025** y deja fuera 2026.
 7. **Gastos operacionales 2026 (I66):** excluyen los "dividendos" de AC86. Es coherente con el criterio de Sergio. En 2025 la fila 76 muestra una recompra o dividendos de −150 M.
+
+## Pestaña 9 — Facturas (revisada 22-dic-2026)
+La maneja Paula. Columnas:
+- A: fecha de elaboración.
+- B: proyección de pago.
+- C: número de factura.
+- D: cliente.
+- E: observaciones (la bitácora de cobro).
+- F: % de desembolso.
+- G: valor sin IVA.
+- H: IVA.
+- I: total.
+- J: estado.
+- K y L: % y valor de ReteIVA.
+- M: neto a recibir.
+- N: estado para contabilidad.
+
+**Colores:** las filas en verde, amarillo, naranja y azul están al día (verde = pagada). Las filas en blanco con "Por confirmar" son propuestas que no se han actualizado; algunas están en standby y otras se cayeron. Según Sergio, CAF, Habitat y Banco Sol ya no van.
+
+**Hallazgos del 22-dic (solo lectura):**
+- **Total de la fila 90:** suma todo junto (pagadas, por cobrar y propuestas muertas), así que no sirve como indicador.
+- **FE6 IFS (fila 28):** I y M están vacías. Faltan 47,8 M en el total y en el neto.
+- **Fila 61 (Banco Popular, 53,5 M + IVA):** no tiene número de factura en C. Por las filas de abajo, debería ser la FE 313.
+- **FE318 (30 % final del CSC, 453,5 M):** sigue como "Enviada". Sergio confirma que ya se pagó.
+- **IVA a clientes del exterior:** en propuestas como Banco Sol, Cuscatlán, Pacífico y Habitat aparece IVA del 19 %. Las facturas del exterior ya emitidas (BI, Bolivariano, KPMG, BCP) van sin IVA, como exportación de servicios.
+- **Cuscatlán:** dice USD 6.000 pero registra 65 M, que no cuadra con la TRM.
+- **Cruce con el presupuesto de diciembre del Flujo de caja:**
+  - Banco Popular por ~56 M (FE313 + FE291), Banregio 5,5 M, BCP 28,8 M y FE316 por 5 M no están en la proyección de diciembre. Son caja adicional en diciembre o enero.
+  - Banco de Occidente por 4,5 M sí está proyectado en diciembre, pero la factura todavía no se ha emitido.

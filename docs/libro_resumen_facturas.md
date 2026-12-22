@@ -226,7 +226,8 @@ La maneja Paula. Columnas:
   - Febrero: se suman las cesantías de quienes ya estaban en nómina.
   - Junio y diciembre: base × 1,5, por las primas. Como se aplica también a los de prestación de servicios, ya es conservador.
   - Total del año: 1.403 M. La hoja calcula un "Total Costo" causado de 1.470 M.
+- **Raúl en nómina 2027 (11,2 M):** como empleador, Libertat está obligada a aplicar los embargos que lleguen sobre su salario. Es un tema para su abogado y Fernando.
 - **Observaciones para validar con Fernando:**
   - **Seguridad social (H21):** se calcula como el 15 % de los salarios de nómina. El piso es ~16,5 %: pensión 12 %, caja 4 % y ARL ~0,5 %. Si aplican salud del 8,5 % e ICBF/SENA del 5 %, por la Ley de Rescate o por no tener la exoneración, sube a ~30 %. Eso serían ~+12 M/mes.
-  - **Aumentos:** se usa una inflación del 7 %, pero el salario mínimo 2027 sube 10,1 % y el auxilio de transporte 18,1 %. Pesa en los salarios cercanos al mínimo (asistente).
+  - **Aumentos:** se usa una inflación del 7 %. Si el decreto del salario mínimo 2027 sube más que eso, hay que ajustar los salarios cercanos al mínimo (asistente, Natalia) y el auxilio de transporte. **Pendiente: verificar la cifra oficial, no la conozco.**
   - **Reserva de liquidación 2027:** con ~80 M/mes de salarios de nómina en 2027, un mes de salarios son ~80 M.
